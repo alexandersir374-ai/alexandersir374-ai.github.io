@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhamad Hakim | Secure Software Developer E-Portfolio</title>
+<meta name="claude:search" content="A one-page career e-portfolio for a computer science student, built for a network security course. It explores three security careers, explains the chosen career of secure software developer, assesses skills against job requirements, and sets out a dated development plan with certificates and references. Clean white and black layout with a yellow highlight and a layered application diagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#141413,#ecebe6);--mute:light-dark(#5c5c58,#a9a8a1);--plane:light-dark(#d8d8d4,#2a2a28);--line:light-dark(#141413,#ecebe6);--hi:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.08;margin:0 0 .5em}h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:20px;line-height:1.25}
+p{max-width:70ch;margin:0 0 1em}a{color:inherit;text-underline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,104px) 0;border-top:1px solid var(--line)}
+.lab{font-size:14px;color:var(--mute);margin-bottom:10px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--plane)}th{font-weight:600;border-bottom:2px solid var(--line)}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--plane)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-weight:700;white-space:nowrap}
+nav .links{display:flex;gap:18px;overflow-x:auto;margin-left:auto;font-size:15px;scrollbar-width:none}
+nav .links a{text-decoration:none;white-space:nowrap;padding:18px 0;flex:none}
+nav .links a:hover,nav .links a:focus-visible{text-decoration:underline}
+@media(max-width:900px){nav{position:static}nav .wrap{flex-wrap:wrap;height:auto;padding-top:12px}nav .links{width:100%;margin:0}}
+</style>
+<nav><div class="wrap"><b>Muhamad Hakim</b><div class="links">
+<a href="#about">About</a><a href="#careers">Careers</a><a href="#selected">Selected career</a><a href="#future">Future</a><a href="#skills">Skills &amp; gaps</a><a href="#plan">Plan</a><a href="#reflection">Reflection</a><a href="#evidence">Evidence</a></div></div></nav>
+
+<style>
+.hero{border-top:0;padding-top:clamp(40px,6vw,72px);background:var(--plane)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,56px);letter-spacing:-.01em}
+.hero .mark{background:var(--hi);color:#141413;padding:0 .15em}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;margin:26px 0;font-size:15px}
+.facts span{display:block;color:var(--mute);font-size:13.5px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:2px solid var(--line);text-decoration:none;font-weight:600}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:var(--bg)}
+.dia{width:100%;height:auto;display:block}
+.dia text{fill:var(--ink);font:500 13px "Hanken Grotesk",sans-serif}
+.dia .s{fill:var(--mute);font-size:11.5px}
+.dia .box{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+.dia .ln{stroke:var(--line);stroke-width:1.2;fill:none}
+.dia .hl{fill:var(--hi);stroke:#141413;stroke-width:1.5}
+.dia .hlt{fill:#141413}
+@media(max-width:800px){.hero .grid{grid-template-columns:1fr}}
+</style>
+<section class="hero" id="top"><div class="wrap grid">
+<div>
+<div class="lab">CSA30203 Special Topics in Computer Network Security · Individual E-Portfolio</div>
+<h1>Building software that people can <span class="mark">trust</span>.</h1>
+<p>I am a Software Development student working towards a career as a <strong>Secure Software Developer</strong>: someone who builds web and mobile systems with security designed in from the first line of code.</p>
+<div class="facts">
+<div><span>Name</span>Muhamad Hakim bin Sanusi</div>
+<div><span>Matric no.</span>083186</div>
+<div><span>Programme</span>B.Sc. Computer Science (Software Development), UniSZA</div>
+<div><span>Status</span>Semester 5, 2026/2027</div>
+</div>
+<a class="btn" href="#selected">See my selected career</a>
+</div>
+<figure style="margin:0">
+<svg class="dia" viewBox="0 0 560 420" role="img" aria-label="Diagram of a layered application showing where network security applies: HTTPS between user and app, authentication at the API, access control and validation in the code, encryption at the database.">
+<text x="0" y="16" class="s">Where network security touches the software I build</text>
+<rect class="box" x="10" y="40" width="130" height="64"/><text x="24" y="68">User device</text><text x="24" y="88" class="s">mobile app / browser</text>
+<rect class="box" x="210" y="40" width="150" height="64"/><text x="224" y="68">API &amp; backend</text><text x="224" y="88" class="s">business logic</text>
+<rect class="box" x="420" y="40" width="130" height="64"/><text x="434" y="68">Database</text><text x="434" y="88" class="s">personal data</text>
+<path class="ln" d="M140 72H210M360 72H420"/>
+<rect class="hl" x="146" y="120" width="58" height="26"/><text class="hlt" x="152" y="138">HTTPS</text>
+<path class="ln" d="M175 120V76"/>
+<rect class="box" x="210" y="160" width="150" height="48"/><text x="222" y="189">Authentication</text>
+<path class="ln" d="M285 104V160"/>
+<rect class="box" x="210" y="228" width="150" height="48"/><text x="222" y="257">Access control</text>
+<path class="ln" d="M285 208V228"/>
+<rect class="box" x="210" y="296" width="150" height="48"/><text x="222" y="325">Input validation</text>
+<path class="ln" d="M285 276V296"/>
+<rect class="box" x="420" y="160" width="130" height="48"/><text x="432" y="189">Encryption at rest</text>
+<path class="ln" d="M485 104V160"/>
+<rect class="box" x="10" y="160" width="150" height="48"/><text x="22" y="189">Secure API calls</text>
+<path class="ln" d="M75 104V160"/>
+<rect class="box" x="420" y="228" width="130" height="48"/><text x="432" y="257">Logging &amp; alerts</text>
+<path class="ln" d="M485 208V228"/>
+<text x="10" y="390" class="s">Every box is a place where a developer's decision either protects or exposes user data.</text>
+</svg>
+</figure>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.chips span{border:1px solid var(--line);padding:4px 10px;font-size:14px}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap">
+<div class="lab">a · Academic background, interests and career direction</div>
+<h2>About me</h2>
+<div class="two">
+<div>
+<p>I am in my fifth semester of the Bachelor of Computer Science (Software Development) at Universiti Sultan Zainal Abidin (UniSZA). My studies have covered programming, software testing, cloud computing and, this semester, computer network security.</p>
+<p>What draws me to computing is how fast systems are developing. I want to understand how systems such as websites and apps actually work, and how they make everyday tasks easier for people. Studying network security showed me the other side of that: a system that makes life easier is only useful if people can trust it with their data.</p>
+<p><strong>Initial career aspiration:</strong> to become a software developer who builds secure web and mobile applications, and to grow into a role where I also guide other developers on secure coding.</p>
+</div>
+<div>
+<h3>Computing areas that interest me</h3>
+<div class="chips"><span>Web &amp; mobile development</span><span>How systems work end to end</span><span>Software testing</span><span>Application security</span><span>AI tools</span></div>
+<h3>Skills I already have</h3>
+<div class="chips"><span>Java</span><span>Flutter &amp; Dart</span><span>Firebase</span><span>Manual software testing</span><span>Canva design</span><span>AI tools &amp; prompting</span><span>Teamwork</span><span>Presentation</span></div>
+<h3>Type of work that interests me</h3>
+<p>Hands-on building and testing: designing features, finding what breaks, and fixing it before users are affected.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.card{border:1.5px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:10px}
+.card.pick{background:var(--plane)}
+.card dl{margin:0;font-size:15px}.card dt{font-weight:600;margin-top:10px}.card dd{margin:2px 0 0}
+.tag{align-self:flex-start;background:var(--hi);color:#141413;font-size:13px;font-weight:600;padding:2px 8px}
+.src{font-size:13.5px;color:var(--mute);margin-top:auto;padding-top:10px}
+@media(max-width:960px){.cards{grid-template-columns:1fr}}
+</style>
+<section id="careers"><div class="wrap">
+<div class="lab">b · Career exploration</div>
+<h2>Three security careers that fit a software background</h2>
+<p>I compared three pathways that start from software development but carry clear security responsibilities. All three are actively hiring in Kuala Lumpur, and the job advertisements I used are linked under each card.</p>
+<div class="cards" id="careerCards"></div>
+</div></section>
+
+<style>
+.resp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.resp div{border-left:4px solid var(--line);padding:4px 0 4px 16px}
+.resp div.k{border-left-color:var(--hi)}
+@media(max-width:800px){.resp{grid-template-columns:1fr}}
+</style>
+<section id="selected"><div class="wrap">
+<div class="lab">c · My selected career and its relevance to network security</div>
+<h2>Why I chose Secure Software Developer</h2>
+<div class="two">
+<div>
+<h3>Why this career</h3>
+<p>I enjoy finding out how systems work and building things that make tasks easier. A Secure Software Developer does exactly that, but with one extra responsibility: making sure what is built cannot be easily misused. It keeps me in development, which is where my degree and my strongest skills are, while letting me go deeper into security.</p>
+<h3>How it connects to my studies and projects</h3>
+<p>My Final Year Project, <strong>E-FoodCourt</strong>, is a Flutter and Firebase app with three types of users: customers, vendors and admin. That alone raises security questions: a customer must never reach vendor or admin functions, and order and payment data must be protected. Broken access control is still the number one risk in the <a href="https://owasp.org/Top10/2025/">OWASP Top 10:2025</a>, so this is a real, practical concern in my own project.</p>
+<p>My software testing experience (my Software Testing course and the MSTB Testing Cup) also matters: security testing grows directly out of functional testing.</p>
+</div>
+<div>
+<h3>Where network security is relevant to the role</h3>
+<p>Software never runs alone. Every request from an app crosses a network, so a developer must design for the moment data leaves the device.</p>
+<div class="resp">
+<div class="k"><strong>Secure communication</strong><br>Use HTTPS/TLS for every API call and never send tokens or personal data in plain text or in URLs.</div>
+<div class="k"><strong>Authentication</strong><br>Verify who the user is with proven methods, store passwords safely, and manage sessions and tokens properly.</div>
+<div><strong>API security &amp; access control</strong><br>Check on the server, not only in the app, what each role (customer, vendor, admin) may do.</div>
+<div><strong>Data protection</strong><br>Collect only what is needed and protect stored personal data, in line with Malaysia's PDPA.</div>
+<div><strong>Application vulnerabilities</strong><br>Prevent injection, misconfiguration and unsafe dependencies before release.</div>
+<div><strong>Logging &amp; monitoring</strong><br>Record security events so attacks can be noticed and investigated quickly.</div>
+</div>
+</div>
+</div>
+</div></section>
+
+<style>
+.trend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1.6fr);gap:20px;padding:22px 0;border-bottom:1px solid var(--plane)}
+.trend h3{margin:0}.trend .big{font-size:clamp(34px,4vw,46px);font-weight:700;line-height:1}
+.trend .big+span{display:block;font-size:13.5px;color:var(--mute)}
+@media(max-width:800px){.trend{grid-template-columns:1fr;gap:8px}}
+</style>
+<section id="future"><div class="wrap">
+<div class="lab">d · Future prospects and emerging developments</div>
+<h2>Four developments that will change how secure software is built</h2>
+<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1.6fr);gap:20px;font-size:14px;color:var(--mute);border-bottom:2px solid var(--line);padding-bottom:8px" class="thead-like"><span>Development</span><span>(a) How it may change my career</span><span>(b) New knowledge or skills I will need</span></div>
+<div id="trends"></div>
+</div></section>
+
+<style>
+.lvl{display:inline-block;padding:1px 8px;font-size:13px;border:1px solid var(--line);white-space:nowrap}
+.gap-Major{background:var(--hi);color:#141413;border-color:#141413}
+</style>
+<section id="skills"><div class="wrap">
+<div class="lab">e · Transferable skills and competency gaps</div>
+<h2>Where I stand against the job requirements</h2>
+<p>The requirements below come from the job advertisements in section b, which repeatedly ask for OWASP Top 10 knowledge, secure coding, security testing tools and CI/CD experience. My honest assessment: my development and testing skills transfer well, but my security-specific skills are still at a basic level. My biggest gap is hands-on secure coding.</p>
+<div class="scroll"><table class="stack" id="gapTable"><thead><tr><th>Career requirement</th><th>My current capability</th><th>Evidence</th><th>Gap</th><th>Improvement needed</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section id="plan"><div class="wrap">
+<div class="lab">f · Personal career development plan</div>
+<h2>My plan, from now until graduation and beyond</h2>
+<p>Each goal below answers one of the gaps in section e. The plan starts in January 2027 and runs through my final year, industrial training and first years of work.</p>
+<div class="scroll"><table class="stack" id="planTable"><thead><tr><th>Goal</th><th>Action</th><th>Expected evidence</th><th>Timeline</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<style>
+.q{border-top:1px solid var(--plane);padding:20px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px}
+.q h3{margin:0;font-size:18px}
+.commit{background:var(--hi);color:#141413;padding:22px 24px;margin-top:20px;font-size:18px}
+@media(max-width:800px){.q{grid-template-columns:1fr;gap:6px}}
+</style>
+<section id="reflection"><div class="wrap">
+<div class="lab">g · Personal reflection</div>
+<h2>What this exploration taught me</h2>
+<div class="q"><h3>What did I learn about my selected career?</h3><p>Before this assignment I thought security was a separate job done by a separate team. Reading real job advertisements changed that: companies want developers who already understand OWASP risks, secure coding and testing tools. Security is part of the developer's job, not something added at the end.</p></div>
+<div class="q"><h3>How has my understanding of network security changed?</h3><p>I used to see network security as firewalls and routers. Now I see that every API call my app makes travels across a network, so my own code decides whether data is sent securely, whether a user is really who they claim to be, and what they are allowed to access.</p></div>
+<div class="q"><h3>Which existing skills could help me enter this career?</h3><p>My development skills (Java, Flutter, Firebase) and my testing experience. Testing taught me to think about how a system can fail, and that is the same mindset needed to find security weaknesses. Completing Google AI Essentials also taught me to check AI output before trusting it, which applies directly to AI-generated code.</p></div>
+<div class="q"><h3>What is my most important competency gap?</h3><p>Hands-on secure coding. I know the names of common vulnerabilities, but I have not yet found and fixed them in real code.</p></div>
+<div class="q"><h3>What is the first action I am committed to taking?</h3><div><p>Review my own Final Year Project, E-FoodCourt, against the OWASP Top 10:2025, starting with access control between customers, vendors and admin, and fix what I find.</p></div></div>
+<div class="commit"><strong>My commitment:</strong> by March 2027 I will have completed a security fundamentals certificate and a documented security review of my own FYP.</div>
+</div></section>
+
+<style>
+.ev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.ev figure{margin:0;border:1.5px solid var(--line)}
+.ev img{width:100%;height:auto;display:block;border-bottom:1.5px solid var(--line)}
+.ev figcaption{padding:14px 16px;font-size:15px}
+.proj{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:20px}
+.proj>div{border:1.5px solid var(--line);padding:18px}
+.proj .c4u{grid-column:1/-1}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.shots figure{margin:0;flex:0 0 200px;scroll-snap-align:start}.shots figure.wide{flex-basis:524px}
+.shots img{width:100%;height:310px;object-fit:cover;object-position:top;display:block;border:1px solid var(--line)}
+.shots figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
+@media(max-width:600px){.shots figure{flex-basis:168px}.shots figure.wide{flex-basis:440px}.shots img{height:260px}}
+ol.refs{padding-left:1.2em;font-size:15px}ol.refs li{margin-bottom:8px;overflow-wrap:anywhere}
+@media(max-width:800px){.ev,.proj{grid-template-columns:1fr}}
+</style>
+<section id="evidence"><div class="wrap">
+<div class="lab">h · Supporting evidence and references</div>
+<h2>Evidence</h2>
+<h3>Certificates</h3>
+<div class="ev">
+<figure><img src="cert-google-ai.jpg" alt="Google AI Essentials Specialization certificate issued to Muhamad Hakim bin Sanusi" loading="lazy"><figcaption><strong>Google AI Essentials Specialization</strong> · Google via Coursera · 12 Dec 2026 · five courses including Use AI Responsibly.<br><a href="https://coursera.org/verify/specialization/OL0TS1SUCD7B">Verify this certificate</a></figcaption></figure>
+<figure><img src="cert-mstb.jpg" alt="Malaysia Testing Cup certificate of participation issued to Muhamad Hakim Sanusi" loading="lazy"><figcaption><strong>Malaysia Testing Cup: Certificate of Participation</strong> · Malaysian Software Testing Board (MSTB) · 14 Nov 2026 · took part in the online Pre-Qualifier to the World's Best Tester Competition. Credential ID 136591752.</figcaption></figure>
+</div>
+<h3 style="margin-top:44px">Projects</h3>
+<div class="proj">
+<div><strong>E-FoodCourt (Final Year Project)</strong><p style="margin:.4em 0 0">Mobile food ordering app for shopping mall food courts with dish recommendations. Flutter + Firebase, Android; customer, vendor and admin roles.</p></div>
+<div class="c4u"><strong>Coffee4U2 (previous semester)</strong><p style="margin:.4em 0 12px">Prototype mobile coffee shop app: login and registration, separate User and Staff access, a searchable coffee menu with drink customisation, and payment by scanning a Coffee4U2 QR code. Built in Android Studio with Flutter. The login, role separation and payment screens are where I first had to think about authentication, access control and payment security.</p>
+<div class="shots"><figure><img src="c4u-login.jpg" alt="Coffee4U2 login and register screen" loading="lazy"><figcaption>Login / Register: authentication</figcaption></figure><figure class="wide"><img src="c4u-roles.jpg" alt="Coffee4U2 screen to continue as User or Staff Access" loading="lazy"><figcaption>User vs Staff Access: role separation</figcaption></figure><figure><img src="c4u-menu.jpg" alt="Coffee4U2 coffee menu with search and drink cards" loading="lazy"><figcaption>Coffee menu with search</figcaption></figure><figure><img src="c4u-qr.jpg" alt="Coffee4U2 payment QR scanner screen" loading="lazy"><figcaption>Scan Payment QR: payment flow</figcaption></figure></div></div>
+</div>
+<h3 style="margin-top:44px">References</h3>
+<ol class="refs" id="refs"></ol>
+</div></section>
+
+<style>
+footer{background:#141413;color:#ecebe6;padding:36px 0;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+</style>
+<footer><div class="wrap"><span>Muhamad Hakim bin Sanusi · 083186 · alexandersir374@gmail.com</span><span>CSA30203 Individual E-Portfolio · Faculty of Informatics and Computing, UniSZA · 2026</span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const careers=[
+{t:'Secure Software Developer',pick:1,resp:'Builds web and mobile features with security designed in: secure coding, input validation, authentication and protecting user data.',tech:'A core language (e.g. Java), web/API development, OWASP Top 10, secure coding, vulnerability detection tools.',soft:'Attention to detail, problem solving, teamwork with designers and testers.',cert:'Bachelor\'s in CS or Software Engineering; later ISC2 CSSLP (4 years\' experience, or 3 with a relevant degree).',ind:'Fintech, e-commerce, cybersecurity product companies, government.',prog:'Junior Developer → Software Engineer → Senior / Security Champion → Lead or AppSec Engineer.',ads:[['InsiderSecurity: Software Engineer, KL (cybersecurity products)','https://apply.workable.com/insidersecurity/jobs/view/92A106F64F']]},
+{t:'Application Security Engineer',resp:'Reviews application code and designs for security risks, runs security testing (SAST, DAST, API, mobile) and helps developers fix issues.',tech:'OWASP Top 10, code review, SAST/DAST tools such as OWASP ZAP or Burp Suite, web protocols and authentication.',soft:'Clear communication with developers, analytical thinking, teaching others secure coding.',cert:'Bachelor\'s in CS/IT; entry: ISC2 CC; advanced: OSCP, CSSLP.',ind:'Banking, fintech, telecommunications, consulting.',prog:'Security Tester → AppSec Engineer → Senior / Lead AppSec Engineer → Security Architect.',ads:[['Mintel: Application Security Engineer II, KL','https://www.mintel.com/job/8069343'],['Testbits: Application Security Tester, KL','https://apply.workable.com/mytestbits/jobs/view/7462E96995']]},
+{t:'DevSecOps Engineer',resp:'Builds security into the delivery pipeline: automated security checks at code commit, build and release, plus cloud and container security.',tech:'CI/CD (e.g. GitHub Actions, Jenkins), cloud platforms, scripting (Python, Java or Go), API security, monitoring and logging.',soft:'Cross-team collaboration, balancing security with delivery speed, automation mindset.',cert:'Bachelor\'s in IT/CS; cloud security certificates (e.g. AWS Security Specialty); most roles ask for 3+ years\' experience.',ind:'Fintech, digital asset platforms, telcos, global software companies.',prog:'Developer or DevOps Engineer → DevSecOps Engineer → Senior / Lead → Platform Security Architect.',ads:[['Bybit: Security Software Engineer (DevSecOps), KL','https://job-boards.eu.greenhouse.io/bybit/jobs/4948720101'],['Fortra: DevSecOps Engineer II, Malaysia','https://careers.ta.com/companies/fortra/jobs/91650029-devsecops-engineer-ii']]}
+];
+const row=(k,v)=>`<dt>${k}</dt><dd>${esc(v)}</dd>`;
+document.getElementById('careerCards').innerHTML=careers.map(c=>`<article class="card${c.pick?' pick':''}">${c.pick?'<span class="tag">My selected career</span>':''}<h3>${esc(c.t)}</h3><dl>${row('Main responsibilities',c.resp)}${row('Technical skills',c.tech)}${row('Personal / professional skills',c.soft)}${row('Qualifications &amp; certifications',c.cert)}${row('Possible industries',c.ind)}${row('Career progression',c.prog)}</dl><div class="src">Job ads: ${c.ads.map(a=>`<a href="${a[1]}">${esc(a[0])}</a>`).join('; ')}</div></article>`).join('');
+
+const trends=[
+['AI in development and attacks','94%','of leaders expect AI to be the biggest force shaping cybersecurity in 2026 (WEF)','AI tools will write more of the code, and attackers will use AI too. My job shifts towards reviewing and securing code rather than only writing it.','Checking AI-generated code for vulnerabilities, protecting apps that use AI (data leaks, prompt injection), using AI responsibly, which I started with Google AI Essentials.'],
+['Software supply chain risk','A03','"Software Supply Chain Failures" is a new category in the OWASP Top 10:2025','Apps depend on many third-party packages (Flutter and Firebase plugins included). A weakness in any one becomes my app\'s weakness.','Dependency scanning, keeping packages updated, reading security advisories, automating checks in CI/CD.'],
+['Post-quantum cryptography','2030','NIST plans to deprecate quantum-vulnerable signature algorithms after 2030','Encryption choices developers make today (RSA, ECC) will need to be replaced. Apps must be built so cryptography can be swapped.','Understanding which libraries and protocols an app relies on, and following NIST\'s new standards (FIPS 203, 204, 205).'],
+['Stricter privacy law in Malaysia','PDPA','2024 amendment: mandatory breach notification and Data Protection Officers','Developers will be expected to build privacy into features from the start, because a breach now has to be reported.','Data minimisation, encryption of personal data, logging that supports breach detection.']
+];
+document.getElementById('trends').innerHTML=trends.map(t=>`<div class="trend"><div><h3>${esc(t[0])}</h3><div class="big" style="margin-top:10px">${esc(t[1])}</div><span>${esc(t[2])}</span></div><p style="margin:0">${esc(t[3])}</p><p style="margin:0">${esc(t[4])}</p></div>`).join('');
+
+const gaps=[
+['Programming','Intermediate','Java coursework; Flutter/Dart in E-FoodCourt and Coffee4U2','Minor','Apply secure coding rules to the code I already write'],
+['Secure coding (OWASP Top 10)','Basic','CSA30203 Network Security course','Major','Practise finding and fixing vulnerabilities in hands-on labs'],
+['Security testing tools (SAST/DAST)','Basic','Manual testing only so far','Major','Learn OWASP ZAP and run it against my own app'],
+['Software testing','Intermediate','MSTB Testing Cup certificate; Software Testing course','Minor','Extend test cases to security test cases'],
+['Authentication & access control','Basic','Login and User/Staff access in Coffee4U2; customer, vendor and admin roles in E-FoodCourt','Moderate','Enforce roles on the server side; learn token and session security'],
+['Networking & secure communication','Basic','CSA30203 Network Security course','Moderate','Learn TLS/HTTPS in practice and API security'],
+['CI/CD & version control','Basic','Have a GitHub account; this portfolio hosted on GitHub Pages','Moderate','Put projects on GitHub with automated checks'],
+['AI tools','Intermediate','Google AI Essentials certificate','Minor','Learn risks of AI-generated code'],
+['Teamwork & communication','Intermediate','Group assignments and presentations','Minor','Practise explaining security issues to non-technical people']
+];
+document.querySelector('#gapTable tbody').innerHTML=gaps.map(g=>`<tr><td><strong>${esc(g[0])}</strong></td><td>${esc(g[1])}</td><td>${esc(g[2])}</td><td><span class="lvl gap-${g[3]}">${esc(g[3])}</span></td><td>${esc(g[4])}</td></tr>`).join('');
+
+const plan=[
+['Build security fundamentals','Complete ISC2 Certified in Cybersecurity (CC) training, or the Google Cybersecurity Certificate on Coursera via UniSZA','Certificate','Jan – Mar 2027'],
+['Close the secure coding gap','Work through PortSwigger Web Security Academy labs on the OWASP Top 10:2025 risks','Lab progress screenshots, short notes','Jan – Jun 2027'],
+['Secure my own project','Review E-FoodCourt against the OWASP Top 10: server-side role checks, Firebase security rules, input validation','Security section in FYP report; before/after fixes','During FYP, 2027'],
+['Learn security testing tools','Scan my own app with OWASP ZAP and fix the findings','Scan report and fix list','Apr – Jul 2027'],
+['Practise DevSecOps basics','Put E-FoodCourt and Coffee4U2 on GitHub with GitHub Actions and dependency alerts','Public repositories with passing checks','Jul – Sep 2027'],
+['Build a professional profile','Create a LinkedIn profile and link it to this portfolio and GitHub','LinkedIn profile','Jan 2027'],
+['Gain industry experience','Apply for industrial training in a software or security team','Internship placement and report','Industrial training semester'],
+['Grow into a senior secure developer','Earn ISC2 CSSLP once I have the required work experience','CSSLP certification','3 – 4 years after graduating']
+];
+document.querySelector('#planTable tbody').innerHTML=plan.map(p=>`<tr><td><strong>${esc(p[0])}</strong></td><td>${esc(p[1])}</td><td>${esc(p[2])}</td><td>${esc(p[3])}</td></tr>`).join('');
+
+const refs=[
+['OWASP Foundation. (2026). OWASP Top 10:2025.','https://owasp.org/Top10/2025/'],
+['World Economic Forum & Accenture. (2026, January 12). Global Cybersecurity Outlook 2026.','https://www.weforum.org/publications/global-cybersecurity-outlook-2026/'],
+['World Economic Forum. (2026, January 12). Cyber-enabled fraud is now one of the most pervasive global threats, says new report.','https://www.weforum.org/stories/2026/01/cyber-enabled-fraud-is-now-one-of-the-most-pervasive-global-threats-says-new-report-45dc3f679b/'],
+['National Institute of Standards and Technology. (2024, August 13). NIST releases first 3 finalized post-quantum encryption standards.','https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards'],
+['Encryption Consulting. (2026). NIST IR 8547 final: Transition to post-quantum cryptography standards.','https://www.encryptionconsulting.com/nist-ir-8547-final-pqc-transition/'],
+['Future of Privacy Forum. (n.d.). Malaysia charts its digital course: A guide to the new frameworks for data protection and AI ethics.','https://fpf.org/blog/malaysia-charts-its-digital-course-a-guide-to-the-new-frameworks-for-data-protection-and-ai-ethics/'],
+['ISC2. (n.d.). CSSLP – Certified Secure Software Lifecycle Professional.','https://isc2.org/csslp'],
+['ISC2. (n.d.). Certified in Cybersecurity (CC): Entry-level training and exam.','https://www.isc2.org/landing/discover-cc'],
+['InsiderSecurity. (2025). Software Engineer (Malaysia) [Job advertisement].','https://apply.workable.com/insidersecurity/jobs/view/92A106F64F'],
+['Mintel. (n.d.). Application Security Engineer II, Kuala Lumpur [Job advertisement].','https://www.mintel.com/job/8069343'],
+['Testbits Sdn Bhd. (2026). Application Security Tester [Job advertisement].','https://apply.workable.com/mytestbits/jobs/view/7462E96995'],
+['Bybit. (n.d.). Security Software Engineer (DevSecOps), Kuala Lumpur [Job advertisement].','https://job-boards.eu.greenhouse.io/bybit/jobs/4948720101'],
+['Fortra. (2026). DevSecOps Engineer II, Malaysia [Job advertisement].','https://careers.ta.com/companies/fortra/jobs/91650029-devsecops-engineer-ii'],
+['Google. (2026). Google AI Essentials Specialization certificate, Muhamad Hakim bin Sanusi.','https://coursera.org/verify/specialization/OL0TS1SUCD7B']
+];
+document.getElementById('refs').innerHTML=refs.map(r=>`<li>${esc(r[0])} <a href="${r[1]}">${esc(r[1])}</a></li>`).join('');
+}
+</script>
+</body>
+</html>
